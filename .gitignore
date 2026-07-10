@@ -28,6 +28,7 @@ bin/
 
 *.DS_Store
 
-# fabric
+# generated NeoForge resources
 
 run/
+src/generated/resources/

@@ -1,0 +1,9 @@
+{
+  "options.neoctm.title": "Ρυθμίσεις του NeoCTM",
+  "options.neoctm.connected_textures": "Ενωμένα Είδη",
+  "options.neoctm.connected_textures.tooltip": "Ενεργοποιήστε ή απενεργοποιήστε τα ενωμένα είδη για τους κύβους.",
+  "options.neoctm.emissive_textures": "Λαμπρά Είδη",
+  "options.neoctm.emissive_textures.tooltip": "Ενεργοποιήστε ή απενεργοποιήστε τα λαμπρά είδη για τα μοντέλα των κύβων και των αντικειμένων.",
+  "options.neoctm.custom_block_layers": "Ορισμένες Στρώσεις Κύβων",
+  "options.neoctm.custom_block_layers.tooltip": "Ενεργοποιήστε ή απενεργοποιήστε τις ορισμένες στρ κύβων."
+}

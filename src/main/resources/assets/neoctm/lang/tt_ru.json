@@ -1,0 +1,9 @@
+{
+  "options.neoctm.title": "NeoCTM көйләүләре",
+  "options.neoctm.connected_textures": "Тоташтырылган текстуралар",
+  "options.neoctm.connected_textures.tooltip": "Блоклар өчен тоташтырылган текстураларны кушырга яки сүндерергә.",
+  "options.neoctm.emissive_textures": "Җемелдек текстуралар",
+  "options.neoctm.emissive_textures.tooltip": "Блок һәм предмет модельләре өчен җемелдек текстураларны кушырга яки сүндерергә.",
+  "options.neoctm.custom_block_layers": "Көйләнгән катламнар",
+  "options.neoctm.custom_block_layers.tooltip": "Көйләнгән блок катламнарын кушырга яки сүндерергә."
+}

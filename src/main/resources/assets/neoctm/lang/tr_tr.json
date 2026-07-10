@@ -1,0 +1,9 @@
+{
+  "options.neoctm.title": "NeoCTM Yapılandırması",
+  "options.neoctm.connected_textures": "Bağlantılı Dokular",
+  "options.neoctm.connected_textures.tooltip": "Bloklar için bağlantılı dokuları aç veya kapat.",
+  "options.neoctm.emissive_textures": "Parlayan Dokular",
+  "options.neoctm.emissive_textures.tooltip": "Eşya ve block modelleri için parlayan dokuları aç veya kapat.",
+  "options.neoctm.custom_block_layers": "Özel Blok Katmanları",
+  "options.neoctm.custom_block_layers.tooltip": "Özel blok katmanlarını aç veya kapat."
+}

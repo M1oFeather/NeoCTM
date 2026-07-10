@@ -1,0 +1,15 @@
+{
+  "sources": [
+    {
+      "type": "neoctm:optifine_directory",
+      "source": "optifine/ctm",
+      "prefix": "optifine/ctm/"
+    },
+    {
+      "type": "neoctm:optifine_directory",
+      "source": "textures",
+      "prefix": "",
+      "emissive": true
+    }
+  ]
+}

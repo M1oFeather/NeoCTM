@@ -1,0 +1,15 @@
+{
+  "options.neoctm.title": "NeoCTM 設定",
+  "options.neoctm.connected_textures": "連接紋理",
+  "options.neoctm.connected_textures.tooltip": "啟用或停用方塊的連接紋理。",
+  "options.neoctm.emissive_textures": "高光紋理",
+  "options.neoctm.emissive_textures.tooltip": "啟用或停用方塊和物品模型的高光紋理。",
+  "options.neoctm.custom_block_layers": "自訂方塊層",
+  "options.neoctm.custom_block_layers.tooltip": "啟用或停用自訂方塊層。",
+  "resourcePack.neoctm.default.name": "NeoCTM - 預設連接紋理",
+  "resourcePack.neoctm.default.description": "NeoCTM 內建資源包：為玻璃、砂岩和書櫃提供連接紋理",
+  "resourcePack.neoctm.glass_pane_culling_fix.name": "NeoCTM - 玻璃片剔除修正",
+  "resourcePack.neoctm.glass_pane_culling_fix.description": "NeoCTM 可選資源包：剔除相鄰玻璃片之間的內部面",
+  "resourcePack.neoctm.connected_glass_all_colors.name": "NeoCTM - 全顏色玻璃連接",
+  "resourcePack.neoctm.connected_glass_all_colors.description": "NeoCTM 可選資源包：啟用後讓玻璃和不同顏色染色玻璃互相連接，玻璃片同樣生效"
+}

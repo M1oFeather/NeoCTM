@@ -1,0 +1,22 @@
+{
+  "options.neoctm.title": "NeoCTM 配置",
+  "options.neoctm.summary": "面向 NeoForge 原生环境的连接纹理支持，兼容 OptiFine 风格的 CTM、发光纹理和自定义方块渲染层。",
+  "options.neoctm.runtime": "运行环境",
+  "options.neoctm.runtime.detail": "Mod ID：%s。原生运行在 NeoForge 上，不依赖 Connector 或 Forgified Fabric API。",
+  "options.neoctm.packs": "内置资源包",
+  "options.neoctm.pack_line": "%s：%s",
+  "options.neoctm.toggles": "功能开关",
+  "options.neoctm.save": "保存",
+  "options.neoctm.connected_textures": "连接纹理",
+  "options.neoctm.connected_textures.tooltip": "启用或禁用方块的连接纹理.",
+  "options.neoctm.emissive_textures": "发光纹理",
+  "options.neoctm.emissive_textures.tooltip": "启用或禁用方块和物品模型的发光纹理.",
+  "options.neoctm.custom_block_layers": "自定义方块层",
+  "options.neoctm.custom_block_layers.tooltip": "启用或禁用自定义方块层.",
+  "resourcePack.neoctm.default.name": "NeoCTM - 默认连接纹理",
+  "resourcePack.neoctm.default.description": "NeoCTM 内置资源包：为玻璃、砂岩和书架提供连接纹理",
+  "resourcePack.neoctm.glass_pane_culling_fix.name": "NeoCTM - 玻璃板剔除修正",
+  "resourcePack.neoctm.glass_pane_culling_fix.description": "NeoCTM 可选资源包：剔除相邻玻璃板之间的内部面",
+  "resourcePack.neoctm.connected_glass_all_colors.name": "NeoCTM - 全颜色玻璃连接",
+  "resourcePack.neoctm.connected_glass_all_colors.description": "NeoCTM 可选资源包：启用后让玻璃和不同颜色染色玻璃相互连接，玻璃板同样生效"
+}

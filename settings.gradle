@@ -1,9 +1,26 @@
 pluginManagement {
 	repositories {
 		maven {
-			name = 'Fabric'
-			url = 'https://maven.fabricmc.net/'
+			name = 'NeoForge'
+			url = 'https://maven.neoforged.net/releases'
 		}
 		gradlePluginPortal()
 	}
 }
+
+dependencyResolutionManagement {
+	repositoriesMode.set(RepositoriesMode.PREFER_PROJECT)
+	repositories {
+		mavenCentral()
+		maven {
+			name = 'Mojang'
+			url = 'https://libraries.minecraft.net'
+		}
+		maven {
+			name = 'NeoForge'
+			url = 'https://maven.neoforged.net/releases'
+		}
+	}
+}
+
+rootProject.name = 'neoctm'

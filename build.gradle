@@ -1,72 +1,132 @@
 plugins {
-	id 'fabric-loom' version "${loom_version}"
+	id 'java-library'
 	id 'maven-publish'
+	id 'net.neoforged.moddev' version "${moddevgradle_version}"
+	id 'idea'
+	id 'eclipse'
 }
 
-version = project.mod_version + '+' + project.mod_minecraft_version + '.neoforge' + getExtraBuildMetadata()
+version = "${mod_version}-${minecraft_version}-Neoforge"
 group = project.maven_group
 
 base {
 	archivesName = project.archives_base_name
 }
 
-static String getExtraBuildMetadata() {
-	String buildNumber = System.getenv('GITHUB_RUN_NUMBER')
-	if (buildNumber != null) {
-		return ".build.${buildNumber}"
-	}
-	return ''
-}
-
 repositories {
-	maven {
-		name 'TerraformersMC'
-		url 'https://maven.terraformersmc.com'
-	}
-	maven {
-		name 'Modrinth'
-		url 'https://api.modrinth.com/maven'
-	}
-	maven {
-		name 'Shedaniel'
-		url 'https://maven.shedaniel.me'
+	mavenCentral()
+}
+
+repositories.configureEach { repository ->
+	if (repository.name == 'NeoForged Releases' || repository.name == 'NeoForge') {
+		repository.content {
+			includeGroupAndSubgroups 'net.neoforged'
+			includeGroupAndSubgroups 'net.minecraftforge'
+			includeGroupAndSubgroups 'cpw.mods'
+		}
 	}
 }
 
-dependencies {
-	// To change the versions see the gradle.properties file
-	minecraft "com.mojang:minecraft:${project.minecraft_version}"
-	mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
-	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+configurations {
+	localRuntime
+	runtimeClasspath.extendsFrom localRuntime
+}
 
-	// Fabric API
-	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+java {
+	toolchain {
+		languageVersion = JavaLanguageVersion.of(21)
+	}
+	withSourcesJar()
+}
 
-	modImplementation("com.terraformersmc:modmenu:${modmenu_version}") {
-		exclude group: 'net.fabricmc.fabric-api'
+sourceSets {
+	main {
+		resources {
+			srcDir 'src/generated/resources'
+		}
+	}
+}
+
+def generatedModMetadata = layout.buildDirectory.dir('generated/sources/modMetadata')
+
+def replaceProperties = [
+		minecraft_version: minecraft_version,
+		neo_version      : neo_version,
+		mod_id           : mod_id,
+		mod_name         : mod_name,
+		mod_license      : mod_license,
+		mod_version      : version,
+		mod_authors      : mod_authors,
+		mod_description  : mod_description,
+		mod_credits      : mod_credits
+]
+
+tasks.register('generateModMetadata', ProcessResources) {
+	inputs.properties replaceProperties
+	expand replaceProperties
+	from 'src/main/templates'
+	into generatedModMetadata
+}
+
+sourceSets.main.resources.srcDir tasks.named('generateModMetadata')
+
+neoForge {
+	version = project.neo_version
+	ideSyncTask tasks.named('generateModMetadata')
+
+	runs {
+		client {
+			client()
+			ideName = "${project.mod_name} Client"
+			systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+		}
+
+		server {
+			server()
+			ideName = "${project.mod_name} Server"
+			programArgument '--nogui'
+			systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+		}
+
+		gameTestServer {
+			type = "gameTestServer"
+			ideName = "${project.mod_name} Game Test Server"
+			systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+		}
+
+		data {
+			data()
+			ideName = "${project.mod_name} Data"
+			programArguments.addAll '--mod', project.mod_id, '--all', '--output', file('src/generated/resources/').absolutePath, '--existing', file('src/main/resources/').absolutePath
+		}
+
+		configureEach {
+			gameDirectory = layout.projectDirectory.dir('run')
+			ideFolderName = project.mod_name
+			systemProperty 'forge.logging.markers', 'REGISTRIES'
+			systemProperty 'forge.logging.console.level', 'debug'
+			logLevel = org.slf4j.event.Level.DEBUG
+		}
+	}
+
+	mods {
+		"${mod_id}" {
+			sourceSet sourceSets.main
+		}
 	}
 }
 
 processResources {
-	inputs.property 'version', project.version
-
-	filesMatching(['fabric.mod.json', 'META-INF/neoforge.mods.toml']) {
-		expand 'version': project.version
-	}
+	inputs.properties replaceProperties
 }
 
 tasks.withType(JavaCompile).configureEach {
-	it.options.release = 21
+	options.encoding = 'UTF-8'
+	options.release = 21
 }
 
-java {
-	// Loom will automatically attach sourcesJar to a RemapSourcesJar task and to the "build" task
-	// if it is present.
-	// If you remove this line, sources will not be generated.
-	withSourcesJar()
-
-	sourceCompatibility = JavaVersion.VERSION_21
-	targetCompatibility = JavaVersion.VERSION_21
+tasks.matching { it.name == 'net.neoforged.devlaunch.Main.main()' }.configureEach {
+	dependsOn tasks.named('prepareClientRun')
 }
 
 jar {
@@ -75,20 +135,15 @@ jar {
 	}
 }
 
-// configure the maven publication
+tasks.named('wrapper', Wrapper).configure {
+	distributionType = Wrapper.DistributionType.BIN
+}
+
 publishing {
 	publications {
 		create('mavenJava', MavenPublication) {
 			artifactId = project.archives_base_name
 			from components.java
 		}
-	}
-
-	// See https://docs.gradle.org/current/userguide/publishing_maven.html for information on how to set up publishing.
-	repositories {
-		// Add repositories to publish to here.
-		// Notice: This block does NOT have the same function as the block in the top level.
-		// The repositories here will be used for publishing your artifact, not for
-		// retrieving dependencies.
 	}
 }

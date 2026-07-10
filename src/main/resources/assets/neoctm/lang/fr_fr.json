@@ -1,0 +1,9 @@
+{
+  "options.neoctm.title": "Paramètres de NeoCTM",
+  "options.neoctm.connected_textures": "Textures Connectées",
+  "options.neoctm.connected_textures.tooltip": "Active ou désactive les textures connectées des blocs.",
+  "options.neoctm.emissive_textures": "Textures Émissives",
+  "options.neoctm.emissive_textures.tooltip": "Active ou désactive les textures émissives des modèles de blocs et d'objets.",
+  "options.neoctm.custom_block_layers": "Couches Personnalisées",
+  "options.neoctm.custom_block_layers.tooltip": "Active ou désactive les couches de blocs personnalisées"
+}

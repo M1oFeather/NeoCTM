@@ -1,0 +1,9 @@
+{
+  "options.neoctm.title": "Configuración de NeoCTM",
+  "options.neoctm.connected_textures": "Texturas Conectadas",
+  "options.neoctm.connected_textures.tooltip": "Activar o desactivar texturas conectadas para bloques.",
+  "options.neoctm.emissive_textures": "Texturas Emisivas",
+  "options.neoctm.emissive_textures.tooltip": "Activar o desactivar texturas emisivas para modelos de bloques e ítems.",
+  "options.neoctm.custom_block_layers": "Capas de Bloques Personalizadas",
+  "options.neoctm.custom_block_layers.tooltip": "Activar o desactivar capas de bloques personalizadas."
+}

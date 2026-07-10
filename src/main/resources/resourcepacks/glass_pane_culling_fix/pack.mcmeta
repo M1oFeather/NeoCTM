@@ -2,7 +2,7 @@
   "pack": {
     "pack_format": 34,
     "description": {
-      "translate": "resourcePack.continuity.glass_pane_culling_fix.description"
+      "translate": "resourcePack.neoctm.glass_pane_culling_fix.description"
     }
   }
 }

@@ -1,0 +1,9 @@
+{
+  "options.neoctm.title": "Konfigurasi NeoCTM",
+  "options.neoctm.connected_textures": "Tekstur Bersambung",
+  "options.neoctm.connected_textures.tooltip": "Dayakan atau nyahdayakan tekstur yang disambungkan untuk blok.",
+  "options.neoctm.emissive_textures": "Tekstur Emisif",
+  "options.neoctm.emissive_textures.tooltip": "Dayakan atau nyahdayakan tekstur emisif untuk model blok dan item.",
+  "options.neoctm.custom_block_layers": "Lapisan Blok Tersuai",
+  "options.neoctm.custom_block_layers.tooltip": "Dayakan atau nyahdayakan lapisan blok tersuai."
+}

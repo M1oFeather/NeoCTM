@@ -1,0 +1,13 @@
+{
+  "options.neoctm.title": "Параметри NeoCTM",
+  "options.neoctm.connected_textures": "З'єднані текстури",
+  "options.neoctm.connected_textures.tooltip": "Увімкнути з'єднані текстури для блоків.",
+  "options.neoctm.emissive_textures": "Випромінюючі текстури",
+  "options.neoctm.emissive_textures.tooltip": "Увімкнути випромінюючі текстури для блоків та моделів предметів.",
+  "options.neoctm.custom_block_layers": "Власні шари блоків",
+  "options.neoctm.custom_block_layers.tooltip": "Увімкнути власні шари текстур для блоків.",
+  "resourcePack.neoctm.default.name": "Станд. з'єдн. текстури",
+  "resourcePack.neoctm.default.description": "Книжні полиці, пісковик та скло",
+  "resourcePack.neoctm.glass_pane_culling_fix.name": "Виправл. скляні панелі",
+  "resourcePack.neoctm.glass_pane_culling_fix.description": "Виправл. поглинення горизонтальних граней"
+}

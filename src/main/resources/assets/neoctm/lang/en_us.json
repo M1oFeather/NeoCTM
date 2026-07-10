@@ -1,0 +1,22 @@
+{
+  "options.neoctm.title": "NeoCTM Configuration",
+  "options.neoctm.summary": "Native NeoForge connected textures for OptiFine-style CTM, emissive textures, and custom block layers.",
+  "options.neoctm.runtime": "Runtime",
+  "options.neoctm.runtime.detail": "Mod ID: %s. Runs on NeoForge without Connector or Forgified Fabric API.",
+  "options.neoctm.packs": "Built-in resource packs",
+  "options.neoctm.pack_line": "%s: %s",
+  "options.neoctm.toggles": "Feature toggles",
+  "options.neoctm.save": "Save",
+  "options.neoctm.connected_textures": "Connected Textures",
+  "options.neoctm.connected_textures.tooltip": "Enable or disable connected textures for blocks.",
+  "options.neoctm.emissive_textures": "Emissive Textures",
+  "options.neoctm.emissive_textures.tooltip": "Enable or disable emissive textures for block and item models.",
+  "options.neoctm.custom_block_layers": "Custom Block Layers",
+  "options.neoctm.custom_block_layers.tooltip": "Enable or disable custom block layers.",
+  "resourcePack.neoctm.default.name": "NeoCTM - Default Connected Textures",
+  "resourcePack.neoctm.default.description": "Built-in NeoCTM pack for glass, sandstone, and bookshelves",
+  "resourcePack.neoctm.glass_pane_culling_fix.name": "NeoCTM - Glass Pane Culling Fix",
+  "resourcePack.neoctm.glass_pane_culling_fix.description": "Optional NeoCTM pack that culls faces between glass panes",
+  "resourcePack.neoctm.connected_glass_all_colors.name": "NeoCTM - Connected Glass: All Colors",
+  "resourcePack.neoctm.connected_glass_all_colors.description": "Optional NeoCTM pack that connects glass and stained glass across colors"
+}

@@ -1,0 +1,9 @@
+{
+  "options.neoctm.title": "Konfigurovat NeoCTM",
+  "options.neoctm.connected_textures": "Spojené textury",
+  "options.neoctm.connected_textures.tooltip": "Zapnout či vypnout spojené textury bloků.",
+  "options.neoctm.emissive_textures": "Zářící textury",
+  "options.neoctm.emissive_textures.tooltip": "Zapnout či vypnout zářící textury bloků a modelů předmětů.",
+  "options.neoctm.custom_block_layers": "Vlastní vrstvy bloků",
+  "options.neoctm.custom_block_layers.tooltip": "Zapnout či vypnout vlastní vrstvy bloků."
+}

@@ -1,0 +1,13 @@
+{
+  "options.neoctm.title": "NeoCTM seadistus",
+  "options.neoctm.connected_textures": "Ühendatud tekstuurid",
+  "options.neoctm.connected_textures.tooltip": "Luba või keela plokkide ühendatud tekstuurid.",
+  "options.neoctm.emissive_textures": "Hõõguvad tekstuurid",
+  "options.neoctm.emissive_textures.tooltip": "Luba või keela ploki- ja esememudelite hõõguvad tekstuurid.",
+  "options.neoctm.custom_block_layers": "Kohandatud plokikihid",
+  "options.neoctm.custom_block_layers.tooltip": "Luba või keela kohandatud plokikihid.",
+  "resourcePack.neoctm.default.name": "Vaikimisi ühendatud tekstuurid",
+  "resourcePack.neoctm.default.description": "Raamaturiiulid, liivakivi ja klaas",
+  "resourcePack.neoctm.glass_pane_culling_fix.name": "Klaaspaneelide eral. parandus",
+  "resourcePack.neoctm.glass_pane_culling_fix.description": "Parandab ülemise ja alumise külje eralduse"
+}

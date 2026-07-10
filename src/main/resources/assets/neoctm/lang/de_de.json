@@ -1,0 +1,9 @@
+{
+  "options.neoctm.title": "NeoCTM Konfiguration",
+  "options.neoctm.connected_textures": "Verbundene Texturen",
+  "options.neoctm.connected_textures.tooltip": "Aktiviert oder deaktiviert verbundene Texturen für Blöcke.",
+  "options.neoctm.emissive_textures": "Leuchtende Texturen",
+  "options.neoctm.emissive_textures.tooltip": "Aktiviert oder deaktiviert leuchtende Texturen für Blöcke und Gegenstände.",
+  "options.neoctm.custom_block_layers": "Benutzerdefinierte Block Ebenen",
+  "options.neoctm.custom_block_layers.tooltip": "Aktiviert oder deaktiviert benutzerdefinierte Block Ebenen."
+}

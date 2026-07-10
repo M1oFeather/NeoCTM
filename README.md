@@ -1,16 +1,14 @@
-# Continuity
+# NeoCTM
 
-Continuity is a Fabric mod that allows resource packs that use the OptiFine connected textures format, OptiFine emissive textures format (only for blocks and item models), or OptiFine custom block layers format to work without OptiFine.
+NeoCTM is a native NeoForge 1.21.1 client mod that allows resource packs using the OptiFine connected textures format, OptiFine emissive textures format (for block and item models), or OptiFine custom block layers format to work without OptiFine.
 
-Continuity depends on Fabric API and is client-side only. It includes two built-in resource packs. The Default Connected Textures pack provides connected textures for glass, sandstone, and bookshelves, similar to the built-in connected textures provided by OptiFine. The Glass Pane Culling Fix pack culls faces between vertically stacked glass panes to make them look seamless with connected textures.
+NeoCTM uses native NeoForge APIs and does not depend on Connector or Forgified Fabric API. It includes built-in resource packs for default connected textures, glass pane culling, and optional cross-color connected glass.
 
-Formally, Continuity implements the Continuity connected textures specification, Continuity emissive textures specification, and Continuity custom block layers specification. All of these are extensions of the corresponding OptiFine specification and were created to provide more features to resource pack authors. The documentation for the Continuity specifications can be found at the [Continuity wiki](https://github.com/PepperCode1/Continuity/wiki).
+This project is a modified LGPL-3.0-only derivative of PepperCode1/Continuity. The original project implements the Continuity connected textures specification, emissive textures specification, and custom block layers specification, all of which extend the corresponding OptiFine formats.
 
-An official Forge version of Continuity is not planned at this time due to major technical differences between the Fabric and Forge APIs. An official Forge version of Continuity may be considered if these differences are minimized, possibly via the use of libraries.
+The native NeoForge port and additional changes are maintained separately from the upstream Fabric project.
 
 ### Links
 
-[CurseForge Page](https://www.curseforge.com/minecraft/mc-mods/continuity) \
-[Modrinth Page](https://modrinth.com/mod/continuity) \
-[Wiki](https://github.com/PepperCode1/Continuity/wiki) \
-[Discord](https://discord.gg/7rnTYXu)
+[Original Continuity project](https://github.com/PepperCode1/Continuity) \
+[Continuity specification wiki](https://github.com/PepperCode1/Continuity/wiki)

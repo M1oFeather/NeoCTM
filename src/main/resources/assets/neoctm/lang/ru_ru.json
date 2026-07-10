@@ -1,0 +1,13 @@
+{
+  "options.neoctm.title": "Настройки NeoCTM",
+  "options.neoctm.connected_textures": "Соединённые текстуры",
+  "options.neoctm.connected_textures.tooltip": "Переключить соединённые текстуры блоков.",
+  "options.neoctm.emissive_textures": "Светящиеся текстуры",
+  "options.neoctm.emissive_textures.tooltip": "Переключить светящиеся текстуры блоков и моделей предметов.",
+  "options.neoctm.custom_block_layers": "Пользов. слои отрисовки",
+  "options.neoctm.custom_block_layers.tooltip": "Переключить возможность изменения типа отрисовки для блоков.",
+  "resourcePack.neoctm.default.name": "Обычное соединение текстур",
+  "resourcePack.neoctm.default.description": "Книжные полки, песчаник и стекло.",
+  "resourcePack.neoctm.glass_pane_culling_fix.name": "Исправленные грани панелей",
+  "resourcePack.neoctm.glass_pane_culling_fix.description": "Улучшенное отсечение граней стекла"
+}

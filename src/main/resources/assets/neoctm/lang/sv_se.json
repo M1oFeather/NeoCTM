@@ -1,0 +1,9 @@
+{
+  "options.neoctm.title": "NeoCTM Konfiguration",
+  "options.neoctm.connected_textures": "Anslutna Texturer",
+  "options.neoctm.connected_textures.tooltip": "Aktivera eller inaktivera anslutna texturer för block.",
+  "options.neoctm.emissive_textures": "Emissiva Texturer",
+  "options.neoctm.emissive_textures.tooltip": "Aktivera eller inaktivera emissiva texturer för block- och föremålsmodeller.",
+  "options.neoctm.custom_block_layers": "Anpassade Blocklager",
+  "options.neoctm.custom_block_layers.tooltip": "Aktivera eller inaktivera anpassade blocklager."
+}

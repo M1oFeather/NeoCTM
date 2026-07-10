@@ -2,7 +2,7 @@
   "pack": {
     "pack_format": 34,
     "description": {
-      "translate": "resourcePack.continuity.default.description"
+      "translate": "resourcePack.neoctm.default.description"
     }
   }
 }

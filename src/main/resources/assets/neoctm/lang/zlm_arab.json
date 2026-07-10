@@ -1,0 +1,9 @@
+{
+  "options.neoctm.title": "کونفيݢوراسي NeoCTM",
+  "options.neoctm.connected_textures": "تيکستور برسامبوڠ",
+  "options.neoctm.connected_textures.tooltip": "دايکن اتاو ڽهدايکن تيکستور يڠ دسامبوڠکن اونتوق بلوک.",
+  "options.neoctm.emissive_textures": "تيکستور ايميسيف",
+  "options.neoctm.emissive_textures.tooltip": "دايکن اتاو ڽهدايکن تيکستور ايميسيف اونتوق موديل بلوک دان اءيتم.",
+  "options.neoctm.custom_block_layers": "لاڤيسن بلوک ترسواي",
+  "options.neoctm.custom_block_layers.tooltip": "دايکن اتاو ڽهدايکن لاڤيسن بلوک ترسواي."
+}
