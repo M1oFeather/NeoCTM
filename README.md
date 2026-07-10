@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="src/main/resources/assets/neoctm/icon.png" alt="NeoCTM Logo" width="160"/>
+  <img src="src/main/resources/assets/neoctm/icon-flat.png" alt="NeoCTM Logo" width="160"/>
 </p>
 
 <h1 align="center">NeoCTM</h1>
