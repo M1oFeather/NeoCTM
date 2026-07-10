@@ -1,24 +1,36 @@
-name: Java CI with Gradle
+name: Build
 
-on: [ push ]
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
 
 jobs:
   build:
+    name: Build NeoCTM
     runs-on: ubuntu-latest
+
     steps:
-      - uses: actions/checkout@v4
-      - name: Validate Gradle wrapper
-        uses: gradle/wrapper-validation-action@v2
-      - name: Set up JDK 17
-        uses: actions/setup-java@v4
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Java 21
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: 21
-          check-latest: true
-      - name: Build artifacts
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v6
+
+      - name: Build
         run: ./gradlew build --stacktrace
-      - name: Upload artifacts
-        uses: actions/upload-artifact@v4
+
+      - name: Upload jars
+        uses: actions/upload-artifact@v7
         with:
-          name: build-artifacts
-          path: build/libs/
+          name: neoctm-jars
+          path: build/libs/*.jar
+          if-no-files-found: error
