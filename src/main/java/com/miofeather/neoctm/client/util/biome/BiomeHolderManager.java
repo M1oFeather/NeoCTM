@@ -31,8 +31,9 @@ public final class BiomeHolderManager {
 	}
 
 	public static void refreshHolders() {
-		if (Minecraft.getInstance().level != null) {
-			registryAccess = Minecraft.getInstance().level.registryAccess();
+		Minecraft minecraft = Minecraft.getInstance();
+		if (minecraft != null && minecraft.level != null) {
+			registryAccess = minecraft.level.registryAccess();
 		}
 		if (registryAccess == null) {
 			return;

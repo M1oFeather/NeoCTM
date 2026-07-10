@@ -125,10 +125,6 @@ tasks.withType(JavaCompile).configureEach {
 	options.release = 21
 }
 
-tasks.matching { it.name == 'net.neoforged.devlaunch.Main.main()' }.configureEach {
-	dependsOn tasks.named('prepareClientRun')
-}
-
 jar {
 	from('LICENSE') {
 		rename { "${it}_${project.base.archivesName.get()}" }
@@ -145,5 +141,12 @@ publishing {
 			artifactId = project.archives_base_name
 			from components.java
 		}
+	}
+}
+
+idea {
+	module {
+		downloadSources = true
+		downloadJavadoc = true
 	}
 }
