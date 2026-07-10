@@ -1,0 +1,15 @@
+site_name: NeoCTM
+site_description: 面向 Minecraft 1.21.1 / NeoForge 的原生连接纹理与发光纹理支持
+repo_url: https://github.com/M1oFeather/NeoCTM
+repo_name: M1oFeather/NeoCTM
+
+theme:
+  name: readthedocs
+  language: zh
+
+nav:
+  - 首页: index.md
+  - 安装指南: installation.md
+  - 资源包兼容: resource-packs.md
+  - 构建与发布: build-and-release.md
+  - 开发说明: development.md

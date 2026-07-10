@@ -81,10 +81,15 @@ public final class PropertiesParsingHelper {
 					if (path.startsWith("textures/")) {
 						path = path.substring(9);
 					} else if (path.startsWith("optifine/")) {
-						if (redirectHandler == null) {
+						if (path.startsWith("optifine/ctm/")) {
+							if (namespace == null) {
+								namespace = fileLocation.getNamespace();
+							}
+						} else if (redirectHandler != null) {
+							path = redirectHandler.getSourceSpritePath(path + ".png");
+						} else {
 							continue;
 						}
-						path = redirectHandler.getSourceSpritePath(path + ".png");
 						if (namespace == null) {
 							namespace = fileLocation.getNamespace();
 						}

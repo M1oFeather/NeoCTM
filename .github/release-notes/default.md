@@ -1,11 +1,11 @@
 # NeoCTM Release
 
-This release was created automatically from a pushed Git tag.
+本次发布由推送的 Git tag 自动创建。
 
-Download the main `neoctm-*-Neoforge.jar` file from the assets below and place it in the client's `mods` folder.
+请从下方 assets 下载主要的 `neoctm-*-Neoforge.jar` 文件，并放入客户端的 `mods` 文件夹。
 
-## Requirements
+## 运行需求
 
 - Minecraft 1.21.1
-- NeoForge 21.1.217 or newer
+- NeoForge 21.1.217 或更新版本
 - Java 21

@@ -33,13 +33,18 @@ jobs:
         id: notes
         shell: bash
         run: |
+          full_version="$(grep '^mod_version=' gradle.properties | cut -d'=' -f2- | tr -d '\r')"
           notes_file=".github/release-notes/${GITHUB_REF_NAME}.md"
+          if [[ ! -f "${notes_file}" ]]; then
+            notes_file=".github/release-notes/v${full_version}.md"
+          fi
           if [[ ! -f "${notes_file}" ]]; then
             notes_file=".github/release-notes/default.md"
           fi
 
+          echo "full_version=${full_version}" >> "${GITHUB_OUTPUT}"
           echo "notes_file=${notes_file}" >> "${GITHUB_OUTPUT}"
-          echo "title=NeoCTM ${GITHUB_REF_NAME}" >> "${GITHUB_OUTPUT}"
+          echo "title=NeoCTM ${full_version}" >> "${GITHUB_OUTPUT}"
 
       - name: Publish release
         env:
