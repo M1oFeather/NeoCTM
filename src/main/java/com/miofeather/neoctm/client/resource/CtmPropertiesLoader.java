@@ -57,11 +57,15 @@ public class CtmPropertiesLoader {
 
 	private LoadingResult loadAll() {
 		int packPriority = 0;
+		ConnectedGlassCulling.setAllColorGlassPackActive(false);
 		Iterator<PackResources> iterator = resourceManager.listPacks().iterator();
 		BooleanState invalidIdentifierState = InvalidIdentifierStateHolder.get();
 		invalidIdentifierState.enable();
 		while (iterator.hasNext()) {
 			PackResources pack = iterator.next();
+			if (pack.packId().contains(ConnectedGlassCulling.ALL_COLOR_GLASS_PACK_ID)) {
+				ConnectedGlassCulling.setAllColorGlassPackActive(true);
+			}
 			loadAll(pack, packPriority);
 			packPriority++;
 		}
@@ -150,3 +154,4 @@ public class CtmPropertiesLoader {
 		}
 	}
 }
+

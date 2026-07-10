@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.miofeather.neoctm.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "HalfTransparentBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
